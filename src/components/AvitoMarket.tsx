@@ -115,13 +115,13 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
   const getConditionBadge = (condition: Item['condition']) => {
     switch (condition) {
       case 'mint':
-        return <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full">Идеал / Пломбы</span>;
+        return <span className="bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-xs font-bold px-2 py-0.5 rounded-full">Идеал / Пломбы</span>;
       case 'good':
-        return <span className="bg-sky-500/20 text-sky-300 border border-sky-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full">Рабочий</span>;
+        return <span className="bg-sky-500/20 text-sky-300 border border-sky-500/40 text-xs font-bold px-2 py-0.5 rounded-full">Рабочий</span>;
       case 'worn':
-        return <span className="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full">Потертый</span>;
+        return <span className="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-xs font-bold px-2 py-0.5 rounded-full">Потертый</span>;
       case 'trash':
-        return <span className="bg-rose-500/20 text-rose-300 border border-rose-500/40 text-[10px] font-bold px-2 py-0.5 rounded-full">На запчасти / Труп</span>;
+        return <span className="bg-rose-500/20 text-rose-300 border border-rose-500/40 text-xs font-bold px-2 py-0.5 rounded-full">На запчасти / Труп</span>;
     }
   };
 
@@ -233,8 +233,8 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
               >
                 {isMySpecialization && <Sparkles className="w-3 h-3 text-amber-400" />}
                 <span>{value.label}</span>
-                <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${
-                  selectedCategory === key ? 'bg-neutral-900 text-amber-400' : 'bg-neutral-900/60 text-neutral-500'
+                <span className={`text-xs px-1.5 py-0.2 rounded-full ${
+                  selectedCategory === key ? 'bg-neutral-900 text-amber-400' : 'bg-neutral-900/60 text-neutral-400'
                 }`}>
                   {count}
                 </span>
@@ -246,8 +246,10 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
         {/* Sub-bar: Sorting & Counter */}
         <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-neutral-800/80 text-xs">
           <div className="flex items-center gap-2">
-            <span className="text-neutral-400">Сортировка:</span>
+            <label htmlFor="feed-sort" className="text-neutral-400">Сортировка:</label>
             <select
+              id="feed-sort"
+              aria-label="Сортировка ленты"
               value={sortOrder}
               onChange={(e) => setSortOrder(e.target.value as any)}
               className="bg-neutral-950 border border-neutral-700/80 rounded-lg px-2.5 py-1 text-xs text-neutral-200 focus:outline-none focus:border-amber-500 cursor-pointer"
@@ -306,7 +308,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                 >
                   {/* Specialization Badge */}
                   {isItemSpecialized && (
-                    <div className="absolute -top-2.5 right-3 bg-amber-500 text-neutral-950 text-[10px] font-black px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
+                    <div className="absolute -top-2.5 right-3 bg-amber-500 text-neutral-950 text-xs font-black px-2 py-0.5 rounded-full flex items-center gap-1 shadow-sm">
                       <Sparkles className="w-3 h-3 stroke-[3]" />
                       Твой профиль (+15% торг)
                     </div>
@@ -351,9 +353,9 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                         <div className="p-2.5 rounded-xl text-xs flex items-start gap-2 mb-3 border bg-rose-950/60 border-rose-600/70 text-rose-200 shadow-sm">
                           <AlertTriangle className="w-4 h-4 shrink-0 text-rose-400 mt-0.5" />
                           <div>
-                            <strong className="block text-rose-300 font-bold uppercase tracking-wider text-[10px]">🚨 ОСТОРОЖНО: СКАМ / ПОДДЕЛКА!</strong>
+                            <strong className="block text-rose-300 font-bold uppercase tracking-wider text-xs">🚨 ОСТОРОЖНО: СКАМ / ПОДДЕЛКА!</strong>
                             <span className="text-[11px] text-rose-200">{item.scamReason}</span>
-                            <div className="mt-1 text-[10px] text-rose-400 font-mono">
+                            <div className="mt-1 text-xs text-rose-400 font-mono">
                               Реальная цена муляжа: <strong>{item.scamRealValue?.toLocaleString('ru-RU')} ₽</strong>
                             </div>
                           </div>
@@ -387,7 +389,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                           <Eye className="w-3.5 h-3.5 text-sky-400" />
                           Осмотреть товар (Глаз-алмаз ур.{skills.assessment})
                         </span>
-                        <span className="text-neutral-500 flex items-center gap-0.5 text-[10px]">
+                        <span className="text-neutral-400 flex items-center gap-0.5 text-xs">
                           -5 <Zap className="w-3 h-3 text-amber-400" />
                         </span>
                       </button>
@@ -398,7 +400,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                   <div className="pt-3 border-t border-neutral-800/80 flex flex-col gap-2.5">
                     <div className="flex items-end justify-between">
                       <div>
-                        <span className="text-[10px] uppercase tracking-wider text-neutral-400 font-semibold block">
+                        <span className="text-xs uppercase tracking-wider text-neutral-400 font-semibold block">
                           Цена продавца
                         </span>
                         <span className="text-lg font-black text-amber-400 font-mono">
@@ -407,14 +409,14 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                       </div>
 
                       <div className="text-right">
-                        <span className="text-[10px] uppercase tracking-wider text-neutral-400 font-semibold block">
+                        <span className="text-xs uppercase tracking-wider text-neutral-400 font-semibold block">
                           Оценка рынка
                         </span>
                         <span className="text-xs font-mono font-bold text-neutral-300">
                           ~{item.currentMarketValue.toLocaleString('ru-RU')} ₽
                         </span>
                         {potentialProfit > 0 && (
-                          <span className="text-[10px] font-mono text-emerald-400 block font-bold">
+                          <span className="text-xs font-mono text-emerald-400 block font-bold">
                             +{potentialProfit.toLocaleString('ru-RU')} ₽
                           </span>
                         )}

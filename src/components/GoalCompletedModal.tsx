@@ -66,7 +66,7 @@ export const GoalCompletedModal: React.FC<GoalCompletedModalProps> = ({
           {nextGoal ? (
             <div className="bg-neutral-800/60 border border-neutral-700/60 rounded-xl p-3.5 flex items-center justify-between gap-3">
               <div>
-                <div className="text-[10px] uppercase tracking-wider text-neutral-400 font-semibold">
+                <div className="text-xs uppercase tracking-wider text-neutral-400 font-semibold">
                   Следующая цель #{nextGoal.id}:
                 </div>
                 <div className="text-xs font-bold text-neutral-200">

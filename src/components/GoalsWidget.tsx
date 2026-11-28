@@ -34,7 +34,7 @@ export const GoalsWidget: React.FC<GoalsWidgetProps> = ({
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="text-[10px] font-semibold text-neutral-400">
+              <span className="text-xs font-semibold text-neutral-400">
                 Цель #{allCompleted ? GOALS.length : currentGoal.id} из {GOALS.length}
               </span>
               <h3 className="font-black text-white text-sm sm:text-base">
@@ -125,15 +125,15 @@ export const GoalsWidget: React.FC<GoalsWidgetProps> = ({
                 }`}
               >
                 <div className="flex items-center justify-between gap-1 mb-1">
-                  <span className="font-bold text-[10px] uppercase text-neutral-400">
+                  <span className="font-bold text-xs uppercase text-neutral-400">
                     #{g.id} {g.title}
                   </span>
                   {isDone ? (
-                    <span className="text-emerald-400 font-bold flex items-center gap-0.5 text-[10px]">
+                    <span className="text-emerald-400 font-bold flex items-center gap-0.5 text-xs">
                       <Check className="w-3 h-3" /> Закрыта
                     </span>
                   ) : isCurrent ? (
-                    <span className="text-amber-400 font-bold text-[10px]">Текущая</span>
+                    <span className="text-amber-400 font-bold text-xs">Текущая</span>
                   ) : (
                     <Lock className="w-3 h-3 text-neutral-600" />
                   )}
@@ -141,7 +141,7 @@ export const GoalsWidget: React.FC<GoalsWidgetProps> = ({
                 <div className="text-[11px] text-neutral-300 font-mono">
                   {g.targetMoney.toLocaleString('ru-RU')} ₽
                 </div>
-                <div className="text-[10px] text-neutral-400 mt-1 line-clamp-1">
+                <div className="text-xs text-neutral-400 mt-1 line-clamp-1">
                   Награда: {g.reward}
                 </div>
               </div>

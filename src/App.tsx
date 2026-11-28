@@ -987,15 +987,15 @@ export default function App() {
           </div>
           <div className="flex justify-between sm:justify-end gap-5 text-xs font-mono text-[#93a096] sm:text-right">
             <div>
-              <span className="block text-[#667467] uppercase tracking-wider text-[10px]">В ленте</span>
+              <span className="block text-[#8b9a8c] uppercase tracking-wider text-xs">В ленте</span>
               <strong className="text-[#e9ad32] text-lg">{gameState.marketFeed.length}</strong>
             </div>
             <div>
-              <span className="block text-[#667467] uppercase tracking-wider text-[10px]">Сделок</span>
+              <span className="block text-[#8b9a8c] uppercase tracking-wider text-xs">Сделок</span>
               <strong className="text-white text-lg">{gameState.dealsCount}</strong>
             </div>
             <div>
-              <span className="block text-[#667467] uppercase tracking-wider text-[10px]">Маржа</span>
+              <span className="block text-[#8b9a8c] uppercase tracking-wider text-xs">Маржа</span>
               <strong className="text-[#8fce7b] text-lg">{gameState.totalProfit.toLocaleString('ru-RU')} ₽</strong>
             </div>
           </div>
@@ -1025,7 +1025,7 @@ export default function App() {
           >
             <Store className="w-4 h-4 shrink-0" />
             <span>Авито</span>
-            <span className="text-[10px] bg-neutral-950 px-1.5 py-0.5 rounded-md font-mono text-neutral-300">
+            <span className="text-xs bg-neutral-950 px-1.5 py-0.5 rounded-md font-mono text-neutral-300">
               {gameState.marketFeed.length}
             </span>
           </button>
@@ -1044,7 +1044,7 @@ export default function App() {
           >
             <Gavel className="w-4 h-4 shrink-0" />
             <span className="truncate">Торги и конфискат</span>
-            <span className="text-[10px] bg-neutral-950 px-1.5 py-0.5 rounded-md font-mono text-neutral-300">
+            <span className="text-xs bg-neutral-950 px-1.5 py-0.5 rounded-md font-mono text-neutral-300">
               {gameState.auctionLots.length}
             </span>
           </button>
@@ -1063,7 +1063,7 @@ export default function App() {
           >
             <Warehouse className="w-4 h-4 shrink-0" />
             <span>Склад</span>
-            <span className="text-[10px] bg-neutral-950 px-1.5 py-0.5 rounded-md font-mono text-neutral-300">
+            <span className="text-xs bg-neutral-950 px-1.5 py-0.5 rounded-md font-mono text-neutral-300">
               {gameState.inventory.length}
             </span>
           </button>
@@ -1083,7 +1083,7 @@ export default function App() {
             <ShoppingBag className="w-4 h-4 shrink-0" />
             <span>Продажи</span>
             {gameState.incomingOffers.length > 0 && (
-              <span className="text-[10px] bg-rose-500 text-white font-bold px-1.5 py-0.2 rounded-full">
+              <span className="text-xs bg-rose-500 text-white font-bold px-1.5 py-0.2 rounded-full">
                 {gameState.incomingOffers.length}
               </span>
             )}
@@ -1153,7 +1153,7 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <footer className="border-t border-neutral-800/80 bg-neutral-900/50 py-4 mt-8 text-neutral-500 text-xs text-center">
+      <footer className="border-t border-neutral-800/80 bg-neutral-900/50 py-4 mt-8 text-neutral-400 text-xs text-center">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p>
             Симулятор Темщика © 2026 • Авито, Банковские торги, Спекуляции и Прокачка переговоров.
@@ -1161,7 +1161,7 @@ export default function App() {
           <div className="flex items-center gap-4">
             <button
               onClick={handleResetGame}
-              className="text-neutral-500 hover:text-rose-400 transition cursor-pointer flex items-center gap-1"
+              className="min-h-11 text-neutral-400 hover:text-rose-400 transition cursor-pointer flex items-center gap-1"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               <span>Начать заново</span>

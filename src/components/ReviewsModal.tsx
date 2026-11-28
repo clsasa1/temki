@@ -118,7 +118,7 @@ export const ReviewsModal: React.FC<ReviewsModalProps> = ({
                         }`}
                       />
                     ))}
-                    <span className="text-[10px] text-neutral-500 ml-1 font-mono">
+                    <span className="text-xs text-neutral-500 ml-1 font-mono">
                       День {rev.day}
                     </span>
                   </div>

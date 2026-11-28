@@ -424,26 +424,26 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                 <span className="font-bold text-white text-sm sm:text-base">
                   {session.npcName}
                 </span>
-                <span className="text-[10px] bg-neutral-700 px-2 py-0.5 rounded text-neutral-300">
+                <span className="text-xs bg-neutral-700 px-2 py-0.5 rounded text-neutral-300">
                   {session.mode === 'buy' ? 'Продавец' : 'Покупатель'}
                 </span>
                 {session.isStrictNoBargain && (
-                  <span className="text-[10px] bg-rose-500/20 text-rose-300 border border-rose-500/40 px-2 py-0.5 rounded-full font-bold">
+                  <span className="text-xs bg-rose-500/20 text-rose-300 border border-rose-500/40 px-2 py-0.5 rounded-full font-bold">
                     ⛔ Без торга
                   </span>
                 )}
                 {session.sellerPersonality === 'stubborn' && (
-                  <span className="text-[10px] bg-purple-500/20 text-purple-300 border border-purple-500/40 px-2 py-0.5 rounded-full font-bold">
+                  <span className="text-xs bg-purple-500/20 text-purple-300 border border-purple-500/40 px-2 py-0.5 rounded-full font-bold">
                     🗿 Упёртый
                   </span>
                 )}
                 {session.sellerPersonality === 'urgent' && (
-                  <span className="text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-2 py-0.5 rounded-full font-bold">
+                  <span className="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 px-2 py-0.5 rounded-full font-bold">
                     ⚡ Срочный слив
                   </span>
                 )}
                 {isSpecializedInItem && (
-                  <span className="text-[10px] bg-amber-500/20 text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+                  <span className="text-xs bg-amber-500/20 text-amber-300 border border-amber-500/40 px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
                     <Sparkles className="w-3 h-3 text-amber-400" />
                     Твой профиль (+15% торг)
                   </span>
@@ -547,7 +547,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
             <div>
               <div className="text-[11px] uppercase tracking-wider text-neutral-400 font-bold mb-2 flex items-center justify-between">
                 <span>Варианты ответа и тактики торга:</span>
-                <span className="text-[10px] text-amber-400 font-normal">
+                <span className="text-xs text-amber-400 font-normal">
                   Навык переговоров ур.{playerSkills.negotiation}
                 </span>
               </div>
@@ -568,7 +568,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                           <div className="text-xs font-bold text-amber-300 truncate">
                             🔍 Указать на дефект: «{session.item.hiddenDefect}»
                           </div>
-                          <div className="text-[10px] text-neutral-400">
+                          <div className="text-xs text-neutral-400">
                             Продавец пойман на дефекте из осмотра! Скидка 25% без потери терпения.
                           </div>
                         </div>
@@ -588,7 +588,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Zap className="w-3.5 h-3.5" />
                       <span>Быстрый кэш</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Заберу за наличку у твоего подъезда прямо сейчас!»
                     </span>
                   </button>
@@ -602,7 +602,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <ShieldCheck className="w-3.5 h-3.5" />
                       <span>Экспертиза</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Вижу следы износа и косяки, скидывай 20%!»
                     </span>
                   </button>
@@ -616,7 +616,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Tag className="w-3.5 h-3.5" />
                       <span>В магазине дешевле</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Новый с гарантией стоит почти столько же, снижай!»
                     </span>
                   </button>
@@ -630,7 +630,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <TrendingDown className="w-3.5 h-3.5" />
                       <span>Скинь на бензин</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Скинь символически на бензин через весь город»
                     </span>
                   </button>
@@ -644,7 +644,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Smile className="w-3.5 h-3.5" />
                       <span>Для племянника</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Беру ребенку на день рождения на последние деньги»
                     </span>
                   </button>
@@ -658,7 +658,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Repeat className="w-3.5 h-3.5" />
                       <span>Обмен с доплатой</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Предлагаю обмен на старый девайс + доплату»
                     </span>
                   </button>
@@ -672,7 +672,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Truck className="w-3.5 h-3.5" />
                       <span>Авито Доставка</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Оплачу прямо сейчас, но компенсируйте доставку»
                     </span>
                   </button>
@@ -686,7 +686,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <AlertTriangle className="w-3.5 h-3.5" />
                       <span>Ультиматум</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Моё последнее слово, если нет — разворачиваюсь»
                     </span>
                   </button>
@@ -703,7 +703,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <AlertTriangle className="w-3.5 h-3.5" />
                       <span>Без торга</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Вещь в идеале, пломбы на месте. Торга нет»
                     </span>
                   </button>
@@ -717,7 +717,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Zap className="w-3.5 h-3.5" />
                       <span>Скидка за скорость</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Заберете в течение часа — уступлю 1 000 ₽»
                     </span>
                   </button>
@@ -731,7 +731,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <TrendingDown className="w-3.5 h-3.5" />
                       <span>500р на дорогу</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Скину 500р на бензин при самовывозе сегодня»
                     </span>
                   </button>
@@ -745,7 +745,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <ShieldCheck className="w-3.5 h-3.5" />
                       <span>Предпродажка и ТО</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Лично всё почистил и протестировал. Гарантия!»
                     </span>
                   </button>
@@ -759,7 +759,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <PhoneCall className="w-3.5 h-3.5" />
                       <span>Очередь звонков</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Звонили двое, едут забирать по полной цене»
                     </span>
                   </button>
@@ -773,7 +773,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Gift className="w-3.5 h-3.5" />
                       <span>Подарок бонусом</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Цену не снижу, но отдам чехол/провода в подарок»
                     </span>
                   </button>
@@ -787,7 +787,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <Repeat className="w-3.5 h-3.5" />
                       <span>Сойтись пополам</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Давайте ровно посередине между нашими ценами»
                     </span>
                   </button>
@@ -801,7 +801,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                       <TrendingUp className="w-3.5 h-3.5" />
                       <span>Бронь залог</span>
                     </div>
-                    <span className="text-[10px] text-neutral-400 font-normal line-clamp-2">
+                    <span className="text-xs text-neutral-400 font-normal line-clamp-2">
                       «Бронь держу только при условии выкупа сегодня»
                     </span>
                   </button>
@@ -817,7 +817,7 @@ export const NegotiationModal: React.FC<NegotiationModalProps> = ({
                 <Check className="w-4 h-4 text-emerald-400 stroke-[3]" />
                 <span><strong>Сделка согласована!</strong> Собеседник готов на цену: <strong>{currentOffer.toLocaleString('ru-RU')} ₽</strong></span>
               </div>
-              <span className="text-[10px] text-emerald-400 font-semibold bg-emerald-900/50 px-2 py-0.5 rounded">Нажмите кнопку ниже для закрытия</span>
+              <span className="text-xs text-emerald-400 font-semibold bg-emerald-900/50 px-2 py-0.5 rounded">Нажмите кнопку ниже для закрытия</span>
             </div>
           )}
 

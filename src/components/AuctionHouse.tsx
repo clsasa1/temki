@@ -92,7 +92,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
           <div>
             <h2 className="text-base sm:text-lg font-black text-white flex items-center gap-2">
               Банковские торги и банкротство
-              <span className="text-[10px] bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
+              <span className="text-xs bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
                 Конфискат
               </span>
             </h2>
@@ -192,11 +192,11 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                   }`}
                 >
                   <div className="flex items-start justify-between gap-2 mb-1.5">
-                    <span className="text-[10px] font-semibold text-amber-400 truncate max-w-[210px] block">
+                    <span className="text-xs font-semibold text-amber-400 truncate max-w-[210px] block">
                       {lot.source}
                     </span>
                     {lot.isCompleted ? (
-                      <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
+                      <span className={`text-xs font-bold px-2 py-0.5 rounded-full ${
                         lot.wonByPlayer
                           ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
                           : 'bg-neutral-800 text-neutral-400'
@@ -204,7 +204,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                         {lot.wonByPlayer ? 'Вы выиграли!' : 'Торги закрыты'}
                       </span>
                     ) : (
-                      <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full flex items-center gap-1 ${
+                      <span className={`text-xs font-bold px-2 py-0.5 rounded-full flex items-center gap-1 ${
                         isWinning
                           ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/30'
                           : 'bg-amber-500/20 text-amber-300 border border-amber-500/30'
@@ -281,7 +281,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                         <span className="text-amber-400 font-mono font-bold block">
                           ~{item.currentMarketValue.toLocaleString('ru-RU')} ₽
                         </span>
-                        <span className="text-[10px] text-neutral-500 font-mono">
+                        <span className="text-xs text-neutral-500 font-mono">
                           {item.weightKg} кг
                         </span>
                       </div>
@@ -294,7 +294,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
               <div className="bg-neutral-950 rounded-2xl p-4 border border-neutral-800 space-y-3">
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 text-center">
                   <div>
-                    <span className="text-[10px] uppercase font-semibold text-neutral-400 block">
+                    <span className="text-xs uppercase font-semibold text-neutral-400 block">
                       Заявленная оценка
                     </span>
                     <span className="text-sm sm:text-base font-extrabold font-mono text-neutral-200">
@@ -302,7 +302,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                     </span>
                   </div>
                   <div>
-                    <span className="text-[10px] uppercase font-semibold text-neutral-400 block">
+                    <span className="text-xs uppercase font-semibold text-neutral-400 block">
                       Текущая ставка
                     </span>
                     <span className="text-base sm:text-lg font-black font-mono text-emerald-400">
@@ -310,7 +310,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                     </span>
                   </div>
                   <div className="col-span-2 sm:col-span-1">
-                    <span className="text-[10px] uppercase font-semibold text-neutral-400 block">
+                    <span className="text-xs uppercase font-semibold text-neutral-400 block">
                       Лидер торгов
                     </span>
                     <span className={`text-xs font-bold truncate block ${
@@ -345,7 +345,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                         </span>
                       </div>
                     </div>
-                    <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-950/60 border border-neutral-800">
+                    <span className="text-xs font-mono px-2 py-0.5 rounded bg-neutral-950/60 border border-neutral-800">
                       Проверено
                     </span>
                   </div>
@@ -361,7 +361,7 @@ export const AuctionHouse: React.FC<AuctionHouseProps> = ({
                         <Award className="w-4 h-4 text-amber-400" />
                         <span>Экспертиза лота: проверить реальную рыночную стоимость</span>
                       </span>
-                      <span className="text-[10px] text-amber-400 font-mono">-8 ⚡</span>
+                      <span className="text-xs text-amber-400 font-mono">-8 ⚡</span>
                     </button>
                   )
                 )}

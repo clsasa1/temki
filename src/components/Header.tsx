@@ -81,7 +81,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Wallet className="w-3.5 h-3.5 text-emerald-400" />
             <div className="flex flex-col">
-              <span className="text-[10px] text-neutral-400 leading-none">
+              <span className="text-xs text-neutral-400 leading-none">
                 Баланс
               </span>
               <span className="text-emerald-400 font-bold text-xs sm:text-sm font-mono leading-tight">
@@ -102,7 +102,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Coins className="w-3.5 h-3.5 text-amber-400" />
             <div className="flex flex-col text-left">
-              <span className="text-[10px] text-neutral-400 leading-none">
+              <span className="text-xs text-neutral-400 leading-none">
                 Пассив / Халтура
               </span>
               <span className="text-xs font-mono font-medium leading-tight">
@@ -127,7 +127,7 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Flame className="w-3.5 h-3.5 text-orange-400" />
             <div className="flex flex-col text-left">
-              <span className="text-[10px] text-neutral-400 leading-none">
+              <span className="text-xs text-neutral-400 leading-none">
                 Авторитет / Кайфы
               </span>
               <span className="text-xs font-mono font-bold text-amber-300 leading-tight">
@@ -163,7 +163,7 @@ export const Header: React.FC<HeaderProps> = ({
             <span className="text-xs font-bold text-white">
               {state.reputation.toFixed(1)}
             </span>
-            <span className="text-[10px] text-neutral-400">
+            <span className="text-xs text-neutral-400">
               ({state.reviews.length})
             </span>
           </button>
@@ -191,7 +191,7 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               id="market-trends-btn"
               onClick={onOpenTrends}
-              className="p-1.5 bg-neutral-800 hover:bg-neutral-700 rounded-lg border border-neutral-700 text-sky-400 transition cursor-pointer"
+              className="min-w-11 min-h-11 flex items-center justify-center p-1.5 bg-neutral-800 hover:bg-neutral-700 rounded-lg border border-neutral-700 text-sky-400 transition cursor-pointer"
               title="Динамика рынка"
               aria-label="Открыть динамику рынка"
             >
@@ -201,7 +201,7 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               id="skills-modal-btn"
               onClick={onOpenSkills}
-              className="p-1.5 bg-neutral-800 hover:bg-neutral-700 rounded-lg border border-neutral-700 text-amber-400 transition cursor-pointer"
+              className="min-w-11 min-h-11 flex items-center justify-center p-1.5 bg-neutral-800 hover:bg-neutral-700 rounded-lg border border-neutral-700 text-amber-400 transition cursor-pointer"
               title="Навыки темщика"
               aria-label="Открыть навыки темщика"
             >
@@ -211,7 +211,7 @@ export const Header: React.FC<HeaderProps> = ({
             <button
               id="sound-toggle-btn"
               onClick={onToggleSound}
-              className="p-1.5 bg-neutral-800 hover:bg-neutral-700 rounded-lg border border-neutral-700 text-neutral-400 hover:text-neutral-200 transition cursor-pointer"
+              className="min-w-11 min-h-11 flex items-center justify-center p-1.5 bg-neutral-800 hover:bg-neutral-700 rounded-lg border border-neutral-700 text-neutral-400 hover:text-neutral-200 transition cursor-pointer"
               title={soundEnabled ? 'Выключить звук' : 'Включить звук'}
               aria-label={soundEnabled ? 'Выключить звук' : 'Включить звук'}
             >

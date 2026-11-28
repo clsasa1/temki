@@ -520,7 +520,7 @@ export const RestorationModal: React.FC<RestorationModalProps> = ({
                       {proc.cost} ₽
                     </span>
                   </button>
-                  <span className="text-[10px] text-neutral-500 flex items-center gap-1 font-mono">
+                  <span className="text-xs text-neutral-500 flex items-center gap-1 font-mono">
                     Тратит: <Zap className="w-3 h-3 text-amber-400" /> {proc.energy}% энергии
                   </span>
                 </div>
