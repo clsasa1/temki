@@ -194,7 +194,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                 sounds.playTap();
                 onRefreshFeed();
               }}
-              className="p-2 bg-neutral-800 hover:bg-neutral-700 text-neutral-300 rounded-xl border border-neutral-700 transition cursor-pointer"
+              className="p-2 min-w-11 min-h-11 flex items-center justify-center bg-neutral-800 hover:bg-neutral-700 text-neutral-300 rounded-xl border border-neutral-700 transition cursor-pointer"
               title="Обновить ленту объявлений (новые продавцы с учетом твоей специализации)"
               aria-label="Обновить ленту объявлений"
             >
@@ -207,7 +207,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
         <div className="flex flex-wrap items-center gap-1.5 pt-1 max-h-28 overflow-y-auto">
           <button
             onClick={() => setSelectedCategory('all')}
-            className={`px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+            className={`px-3 py-1.5 min-h-11 rounded-lg text-xs font-bold whitespace-nowrap transition cursor-pointer ${
               selectedCategory === 'all'
                 ? 'bg-amber-500 text-neutral-950 shadow-sm'
                 : 'bg-neutral-800 text-neutral-400 hover:text-neutral-200 hover:bg-neutral-750'
@@ -223,7 +223,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
               <button
                 key={key}
                 onClick={() => setSelectedCategory(key)}
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1.5 ${
+                className={`px-2.5 py-1.5 min-h-11 rounded-lg text-xs font-semibold whitespace-nowrap transition cursor-pointer flex items-center gap-1.5 ${
                   selectedCategory === key
                     ? 'bg-amber-500 text-neutral-950 shadow-sm font-bold'
                     : isMySpecialization
@@ -252,7 +252,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
               aria-label="Сортировка ленты"
               value={sortOrder}
               onChange={(e) => setSortOrder(e.target.value as any)}
-              className="bg-neutral-950 border border-neutral-700/80 rounded-lg px-2.5 py-1 text-xs text-neutral-200 focus:outline-none focus:border-amber-500 cursor-pointer"
+              className="bg-neutral-950 border border-neutral-700/80 rounded-lg px-2.5 py-1 min-h-11 text-xs text-neutral-200 focus:outline-none focus:border-amber-500 cursor-pointer"
             >
               <option value="default">Лента Авито (по умолчанию)</option>
               <option value="profit">Максимальная маржа</option>
@@ -383,7 +383,7 @@ export const AvitoMarket: React.FC<AvitoMarketProps> = ({
                       <button
                         onClick={() => onInspectItem(item.id)}
                         disabled={playerEnergy < 5}
-                        className="w-full text-left p-1.5 mb-3 rounded-lg bg-neutral-950 hover:bg-neutral-800/60 border border-neutral-800 text-[11px] text-neutral-400 hover:text-sky-300 transition flex items-center justify-between cursor-pointer disabled:opacity-40"
+                        className="w-full min-h-11 text-left p-1.5 mb-3 rounded-lg bg-neutral-950 hover:bg-neutral-800/60 border border-neutral-800 text-[11px] text-neutral-400 hover:text-sky-300 transition flex items-center justify-between cursor-pointer disabled:opacity-40"
                       >
                         <span className="flex items-center gap-1.5">
                           <Eye className="w-3.5 h-3.5 text-sky-400" />
