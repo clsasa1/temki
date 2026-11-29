@@ -116,7 +116,7 @@ export const MyListingsView: React.FC<MyListingsViewProps> = ({
 
                   <div className="flex items-center gap-3">
                     <div className="text-right">
-                      <span className="text-[10px] uppercase font-semibold text-neutral-400 block">
+                      <span className="text-xs uppercase font-semibold text-neutral-400 block">
                         Выставлено на Авито
                       </span>
                       <span className="text-base sm:text-lg font-black font-mono text-emerald-400">
@@ -172,13 +172,13 @@ export const MyListingsView: React.FC<MyListingsViewProps> = ({
                                   <span className="font-bold text-white text-xs sm:text-sm">
                                     {offer.buyerName}
                                   </span>
-                                  <span className="text-[10px] bg-neutral-800 px-2 py-0.5 rounded text-neutral-300 font-mono">
+                                  <span className="text-xs bg-neutral-800 px-2 py-0.5 rounded text-neutral-300 font-mono">
                                     Предлагает: <strong className={isLoss ? 'text-rose-400 font-black' : 'text-emerald-400 font-black'}>
                                       {offer.offeredPrice.toLocaleString('ru-RU')} ₽
                                     </strong>
                                   </span>
                                   {isLoss && (
-                                    <span className="text-[10px] bg-rose-900/80 text-rose-200 px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+                                    <span className="text-xs bg-rose-900/80 text-rose-200 px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
                                       <TrendingDown className="w-3 h-3" />
                                       НИЖЕ ЗАКУПКИ
                                     </span>

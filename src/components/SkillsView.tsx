@@ -143,7 +143,7 @@ export const SkillsView: React.FC<SkillsViewProps> = ({
                       <h4 className="font-extrabold text-white text-sm sm:text-base">
                         {skill.title}
                       </h4>
-                      <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-neutral-800 text-amber-300 border border-neutral-700 font-mono">
+                      <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-neutral-800 text-amber-300 border border-neutral-700 font-mono">
                         Уровень {currentLevel}/10
                       </span>
                     </div>
@@ -187,7 +187,7 @@ export const SkillsView: React.FC<SkillsViewProps> = ({
                     </button>
                   )}
                   {!isMaxed && (
-                    <span className="text-[10px] text-neutral-500 text-right">
+                    <span className="text-xs text-neutral-500 text-right">
                       {canAfford ? 'Доступно для прокачки' : 'Недостаточно средств'}
                     </span>
                   )}

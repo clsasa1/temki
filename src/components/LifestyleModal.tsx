@@ -234,7 +234,7 @@ export const LifestyleModal: React.FC<LifestyleModalProps> = ({
                               {item.cost.toLocaleString('ru-RU')} ₽
                             </span>
                             {item.isRepeatable && (
-                              <span className="text-[10px] bg-[#1b241c] text-[#93a096] px-1.5 py-0.5 rounded font-medium">
+                              <span className="text-xs bg-[#1b241c] text-[#93a096] px-1.5 py-0.5 rounded font-medium">
                                 Повторяемое
                               </span>
                             )}

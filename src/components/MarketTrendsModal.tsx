@@ -56,7 +56,7 @@ export const MarketTrendsModal: React.FC<MarketTrendsModalProps> = ({
             <div>
               <h3 className="font-black text-white text-base sm:text-lg flex items-center gap-2">
                 Динамика рынка и новости
-                <span className="text-[10px] bg-sky-500/20 text-sky-300 border border-sky-500/30 px-2 py-0.5 rounded-full font-bold">
+                <span className="text-xs bg-sky-500/20 text-sky-300 border border-sky-500/30 px-2 py-0.5 rounded-full font-bold">
                   LIVE
                 </span>
               </h3>
@@ -101,7 +101,7 @@ export const MarketTrendsModal: React.FC<MarketTrendsModalProps> = ({
                         <h4 className="font-bold text-white text-sm">
                           {trend.categoryName}
                         </h4>
-                        <span className="text-[10px] text-neutral-400">
+                        <span className="text-xs text-neutral-400">
                           Индекс цен: {trend.multiplier.toFixed(2)}x
                         </span>
                       </div>

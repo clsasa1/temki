@@ -182,7 +182,7 @@ export const PassiveIncomeModal: React.FC<PassiveIncomeModalProps> = ({
                       <div>
                         <div className="flex items-center gap-2">
                           <h4 className="font-bold text-white text-sm">{biz.name}</h4>
-                          <span className="text-[10px] bg-neutral-800 px-1.5 py-0.5 rounded text-neutral-400 font-mono">
+                          <span className="text-xs bg-neutral-800 px-1.5 py-0.5 rounded text-neutral-400 font-mono">
                             {biz.category}
                           </span>
                         </div>

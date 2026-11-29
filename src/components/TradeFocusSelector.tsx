@@ -140,7 +140,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
               <h3 className="font-extrabold text-white text-sm sm:text-base">
                 Выбор специализации и тренды торговли
               </h3>
-              <span className="text-[10px] bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2 py-0.5 rounded-full font-bold">
+              <span className="text-xs bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2 py-0.5 rounded-full font-bold">
                 ВЫБИРАЛКА
               </span>
             </div>
@@ -159,7 +159,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
           >
             <Flame className="w-4 h-4 text-rose-400 animate-pulse" />
             <div className="text-left">
-              <div className="text-[10px] text-neutral-400 uppercase leading-none">Хит дня:</div>
+              <div className="text-xs text-neutral-400 uppercase leading-none">Хит дня:</div>
               <div className="leading-tight text-white">{hottestTrend.categoryName} (+{Math.round((hottestTrend.multiplier - 1) * 100)}%)</div>
             </div>
           </button>
@@ -176,7 +176,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
                 <TrendingUp className="w-4 h-4" />
               </div>
               <div className="min-w-0">
-                <span className="text-[10px] text-emerald-400 font-bold block uppercase tracking-wider">
+                <span className="text-xs text-emerald-400 font-bold block uppercase tracking-wider">
                   🔥 Топ-хайп (Сверхспрос)
                 </span>
                 <span className="text-xs font-semibold text-white truncate block">
@@ -198,7 +198,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
                 <TrendingDown className="w-4 h-4" />
               </div>
               <div className="min-w-0">
-                <span className="text-[10px] text-rose-400 font-bold block uppercase tracking-wider">
+                <span className="text-xs text-rose-400 font-bold block uppercase tracking-wider">
                   📉 Дно рынка (Скупай дешево!)
                 </span>
                 <span className="text-xs font-semibold text-white truncate block">
@@ -219,7 +219,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
               <Sparkles className="w-4 h-4" />
             </div>
             <div className="min-w-0">
-              <span className="text-[10px] text-amber-400 font-bold block uppercase tracking-wider">
+              <span className="text-xs text-amber-400 font-bold block uppercase tracking-wider">
                 Твой активный фокус
               </span>
               <span className="text-xs font-semibold text-white truncate block">
@@ -267,7 +267,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
                       <h4 className={`text-xs font-bold leading-tight ${isSelected ? 'text-amber-300' : 'text-white'}`}>
                         {niche.title}
                       </h4>
-                      <span className="text-[10px] text-neutral-400 block font-medium">
+                      <span className="text-xs text-neutral-400 block font-medium">
                         {niche.tag}
                       </span>
                     </div>
@@ -304,7 +304,7 @@ export const TradeFocusSelector: React.FC<TradeFocusSelectorProps> = ({
                     sounds.playTap();
                     onFilterByCategory(niche.id);
                   }}
-                  className={`text-[10px] font-bold px-2 py-0.5 rounded transition ${
+                  className={`text-xs font-bold px-2 py-0.5 rounded transition ${
                     activeFilterCategory === niche.id
                       ? 'bg-amber-500 text-neutral-950'
                       : 'bg-neutral-800 hover:bg-neutral-700 text-neutral-300'

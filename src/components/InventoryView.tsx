@@ -81,7 +81,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                 <h2 className="text-base sm:text-lg font-black text-white">
                   {warehouse.name}
                 </h2>
-                <span className="text-[10px] bg-neutral-800 text-sky-400 border border-neutral-700 px-2 py-0.5 rounded-full font-bold">
+                <span className="text-xs bg-neutral-800 text-sky-400 border border-neutral-700 px-2 py-0.5 rounded-full font-bold">
                   Уровень {warehouse.level}
                 </span>
               </div>
@@ -212,7 +212,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                           {item.name}
                         </h4>
                         <div className="flex items-center gap-2 mt-1">
-                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-neutral-800 text-neutral-300 border border-neutral-700">
+                          <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-neutral-800 text-neutral-300 border border-neutral-700">
                             {item.condition === 'mint' ? 'Идеал' : item.condition === 'good' ? 'Рабочий' : item.condition === 'worn' ? 'Потертый' : 'Труп/Лом'}
                           </span>
                           <span className="text-[11px] text-neutral-400 font-mono flex items-center gap-1">
@@ -220,7 +220,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                             {item.weightKg} кг
                           </span>
                           {item.isRestored && (
-                            <span className="text-[10px] bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-semibold flex items-center gap-1">
+                            <span className="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-semibold flex items-center gap-1">
                               <Sparkles className="w-3 h-3 text-emerald-400" />
                               Обслужен
                             </span>
@@ -229,7 +229,7 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                       </div>
 
                       {item.isListed && (
-                        <span className="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[10px] font-extrabold px-2 py-1 rounded-lg">
+                        <span className="bg-amber-500/20 text-amber-300 border border-amber-500/40 text-xs font-extrabold px-2 py-1 rounded-lg">
                           На Авито: {item.listedPrice?.toLocaleString('ru-RU')} ₽
                         </span>
                       )}
@@ -252,13 +252,13 @@ export const InventoryView: React.FC<InventoryViewProps> = ({
                   <div className="pt-3 border-t border-neutral-800/80 space-y-3">
                     <div className="flex items-center justify-between text-xs">
                       <div>
-                        <span className="text-[10px] text-neutral-500 uppercase block">Куплен за</span>
+                        <span className="text-xs text-neutral-500 uppercase block">Куплен за</span>
                         <span className="font-mono font-bold text-neutral-300">
                           {boughtPrice.toLocaleString('ru-RU')} ₽
                         </span>
                       </div>
                       <div className="text-right">
-                        <span className="text-[10px] text-neutral-500 uppercase block">Рыночная цена</span>
+                        <span className="text-xs text-neutral-500 uppercase block">Рыночная цена</span>
                         <span className="font-mono font-extrabold text-amber-400">
                           ~{item.currentMarketValue.toLocaleString('ru-RU')} ₽
                         </span>

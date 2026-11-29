@@ -5,6 +5,8 @@ class SoundEffects {
   private soundEnabled: boolean = true;
 
   private initContext() {
+    // До первого жеста пользователя браузер не даёт запустить AudioContext (и пишет warning) — ждём клика/тапа.
+    if (typeof navigator !== 'undefined' && navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
     if (!this.ctx && typeof window !== 'undefined') {
       const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
       if (AudioCtx) {
